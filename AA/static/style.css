@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* Main container */
+.login-box, .box {
+    width: 700px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px gray;
+    text-align: center;
+}
+
+
+/* Heading */
+h2 {
+    color: #007BFF;
+}
+
+h3 {
+    color: #333;
+}
+
+
+/* Login inputs */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+/* Login button */
+button {
+    width: 95%;
+    padding: 12px;
+    background: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+
+button:hover {
+    background: #0056b3;
+}
+
+
+/* Role table */
+table {
+    margin-top: 20px;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+
+table th {
+    background: #007BFF;
+    color: white;
+    padding: 10px;
+}
+
+
+table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+
+table tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #007BFF;
+}
+
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* Security flow box */
+.security-box {
+    margin-top: 20px;
+    background: #e9f5ff;
+    padding: 15px;
+    border-radius: 8px;
+}

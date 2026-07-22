@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Authentication & Authorization System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h2>Authentication & Authorization System</h2>
+
+<p>
+<b>Authentication:</b> Verifies user identity using username and password.
+<br>
+<b>Authorization:</b> Provides access based on assigned roles.
+</p>
+
+
+<h3>Login</h3>
+
+<form action="/authenticate" method="POST">
+
+<input 
+type="text" 
+name="username" 
+placeholder="Username"
+required>
+
+<input 
+type="password" 
+name="password" 
+placeholder="Password"
+required>
+
+<button type="submit">Login</button>
+
+</form>
+
+
+<hr>
+
+<h3>User Role Assignment</h3>
+
+<table border="1" width="100%" cellpadding="8">
+
+<tr>
+    <th>Username</th>
+    <th>Password</th>
+    <th>Assigned Role</th>
+    <th>Permissions</th>
+</tr>
+
+<tr>
+    <td>janet</td>
+    <td>janet@123</td>
+    <td>Admin</td>
+    <td>
+        ✔ View Dashboard<br>
+        ✔ Manage Users<br>
+        ✔ Delete Users<br>
+        ✔ Full System Access
+    </td>
+</tr>
+
+
+<tr>
+    <td>205124049</td>
+    <td>Lokendra@123</td>
+    <td>User</td>
+    <td>
+        ✔ View Profile<br>
+        ✔ Access User Dashboard<br>
+        ✖ Cannot Manage Users
+    </td>
+</tr>
+
+
+</table>
+
+
+<br>
+
+<div>
+<h4>Security Flow</h4>
+
+<p>
+User Login
+→ Authentication Check
+→ Identify Role
+→ Authorization Check
+→ Grant/Deny Access
+</p>
+
+</div>
+
+
+</div>
+
+</body>
+</html>
